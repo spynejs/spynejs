@@ -27,15 +27,18 @@ VBL mirrors the natural language structure used to describe applications: what e
 - **[@spynejs/cms-adapter](https://github.com/spynejs/cms-adapter)**  
   Local development adapter for safe, deterministic JSON persistence
 ---
-## Design System & Theming
+## Design Systems & Theming
 - **[design.spynejs.com](https://design.spynejs.com)**  
-  A token-based design system for SpyneJS applications.
-  It provides structured design primitives—spacing, typography, color, layout, and component-level controls—that can be safely customized without breaking application architecture.
-  The system is intentionally evolving and designed to support:
-  - Custom themes
-  - Controlled visual variation
-  - Design changes that remain compatible with AI-assisted generation and long-lived applications
-  Design tokens act as a stable interface between visual intent and application structure.
+  The SpyneJS design system: token-based primitives for spacing, typography, color, layout, and
+  component-level controls, so visual changes stay compatible with AI-assisted generation and
+  long-lived applications. Developers can theme and customize applications without breaking their
+  structure.<br/>
+  Template: [application-shell](https://github.com/spynejs/application-shell)
+- **[material.spynejs.com](https://material.spynejs.com)**  
+  Material Design 3 (the open design system from Google) rebuilt as SpyneJS components and ported
+  to VBL. Developers can build Material Design applications using generated code; many components
+  are available now, more are being added.<br/>
+  Template: [application-shell-material](https://github.com/spynejs/application-shell-material)
 ---
 ## Developer Tools & Plugins
 - **[spyne-plugin-console](https://github.com/spynejs/spyne-plugin-console)**  
