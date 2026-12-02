@@ -34,6 +34,12 @@ VBL mirrors the natural language structure used to describe applications: what e
   long-lived applications. Developers can theme and customize applications without breaking their
   structure.<br/>
   Template: [application-shell](https://github.com/spynejs/application-shell)
+- **[templates.spynejs.com](https://templates.spynejs.com)**  
+  One application shell drawn by interchangeable themes. The pages, navigation and components are
+  written once under neutral names and tokens, and a theme supplies the values and styles, so a
+  design system can be applied without rewriting the application. The default theme is based on
+  Carbon (the open design system from IBM); more themes are being added.<br/>
+  Template: [application-shell-templates](https://github.com/spynejs/application-shell-templates)
 - **[material.spynejs.com](https://material.spynejs.com)**  
   Material Design 3 (the open design system from Google) rebuilt as SpyneJS components and ported
   to VBL. Developers can build Material Design applications using generated code; many components
